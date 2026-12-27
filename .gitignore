@@ -1,0 +1,25 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# builds
+.next
+out
+dist
+.turbo
+
+# env files stay next to the app that owns them
+.env
+.env.*
+!.env.example
+
+# tooling
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+npm-debug.log*
+pnpm-debug.log*
+
+# local database files
+*.db
+*.db-journal

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@repo/ui/styles.css";
+
+/* 再显式登记一次，避免包解析路径变化后漏扫共享组件。 */
+@source "../../../packages/ui/src/**/*.{ts,tsx}";
+
+@theme inline {
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #0f172a;
+}
