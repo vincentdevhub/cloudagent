@@ -1,0 +1,29 @@
+{
+  "name": "fullstack-monorepo",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=22.13.0",
+    "pnpm": ">=12"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:app-a": "turbo run dev --filter=@repo/app-a",
+    "dev:app-b": "turbo run dev --filter=@repo/app-b",
+    "build": "turbo run build",
+    "build:app-a": "turbo run build --filter=@repo/app-a",
+    "build:app-b": "turbo run build --filter=@repo/app-b",
+    "lint": "turbo run lint",
+    "lint:app-a": "turbo run lint --filter=@repo/app-a",
+    "lint:app-b": "turbo run lint --filter=@repo/app-b",
+    "typecheck": "turbo run typecheck",
+    "typecheck:app-a": "turbo run typecheck --filter=@repo/app-a",
+    "typecheck:app-b": "turbo run typecheck --filter=@repo/app-b",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:"
+  }
+}

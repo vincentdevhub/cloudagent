@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "@repo/ui/styles.css";
+
+@source "../../../packages/ui/src/**/*.{ts,tsx}";
+
+@theme inline {
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #0f172a;
+}
